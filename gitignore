@@ -1,1 +1,12 @@
-venv
+# Virtual environment
+venv/
+
+# Model files
+model.pkl
+vectorizer.pkl
+
+# Dataset (optional)
+data/
+
+# Cache
+__pycache__/
